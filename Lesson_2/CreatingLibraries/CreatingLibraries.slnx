@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../DynamicLibraryHello/DynamicLibraryHello.vcxproj" Id="d55dbc1a-0843-40b7-98f1-8b860d84607f" />
+  <Project Path="CreatingLibraries.vcxproj" Id="0356a14e-0b21-4698-8e5e-62c9919a9c7d" />
+</Solution>
